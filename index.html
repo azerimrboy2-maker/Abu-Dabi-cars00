@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10100f">
+    <meta name="description" content="Discover exceptional luxury and performance cars at Abu Dhabi Cars No. 1. Explore our carefully selected collection and enquire directly on WhatsApp." data-i18n-content="meta-description">
+    <title data-i18n="document-title">Abu Dhabi Cars No. 1 | Exceptional Cars, Exceptional Service</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="public-i18n.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip-content">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Abu Dhabi Cars No. 1 home">
+          <span class="brand-mark" aria-hidden="true">AD<span>1</span></span>
+          <span class="brand-name">ABU DHABI CARS <b>№1</b><small data-i18n="brand-tagline">DRIVE THE EXCEPTIONAL</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation" data-i18n-aria-label="open-navigation">
+          <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation" data-i18n-aria-label="main-navigation">
+          <a href="#collection" data-i18n="nav-collection">Collection</a>
+          <a href="#inventory" data-i18n="nav-all-cars">All cars</a>
+          <a href="#about" data-i18n="nav-difference">Our difference</a>
+          <a href="#contact" data-i18n="nav-contact">Contact</a>
+          <label class="locale-control">
+            <span class="sr-only" data-i18n="language">Language</span>
+            <select id="public-language" aria-label="Language" data-i18n-aria-label="language">
+              <option value="az">AZ</option><option value="tr">TR</option><option value="en">EN</option><option value="ru">RU</option>
+            </select>
+            <span aria-hidden="true">⌄</span>
+          </label>
+          <a class="nav-cta" href="#inventory"><span data-i18n="nav-explore">Explore inventory</span> <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="Luxury sports car on a dramatic desert road" data-i18n-aria-label="hero-image-alt"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content page-width">
+          <p class="eyebrow"><span class="eyebrow-line"></span> ABU DHABI · UAE</p>
+          <h1 id="hero-title"><span data-i18n="hero-title-first">A higher standard</span><br><span><span data-i18n="hero-title-prefix">of</span> <em data-i18n="hero-title-last">driving.</em></span></h1>
+          <p class="hero-copy"><span data-i18n="hero-copy-first">Exceptional cars. Personally selected.</span><br><span data-i18n="hero-copy-last">Find the one that feels like yours.</span></p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#inventory"><span data-i18n="hero-explore">Explore the collection</span> <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#about"><span data-i18n="hero-difference">The Abu Dhabi Cars difference</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-note"><span class="hero-note-line"></span> <span data-i18n="hero-note">MADE FOR THE MOMENT</span></div>
+        <a class="scroll-cue" href="#collection" aria-label="Scroll to featured collection" data-i18n-aria-label="scroll-to-collection"><span></span> <span data-i18n="scroll-to-discover">SCROLL TO DISCOVER</span></a>
+      </section>
+
+      <section class="intro-strip" aria-label="Dealership highlights">
+        <div class="page-width intro-inner">
+          <p><span data-i18n="intro-art">THE ART OF THE</span> <strong data-i18n="intro-drive">RIGHT DRIVE</strong></p>
+          <span class="intro-divider"></span>
+          <p><span data-i18n="intro-curated">CURATED WITH</span> <strong data-i18n="intro-intention">INTENTION</strong></p>
+          <span class="intro-divider"></span>
+          <p><span data-i18n="intro-rooted">ROOTED IN</span> <strong data-i18n="intro-abu-dhabi">ABU DHABI</strong></p>
+        </div>
+      </section>
+
+      <section class="section collection-section" id="collection" aria-labelledby="collection-title">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> <span data-i18n="section-selection">THE SELECTION</span></p>
+              <h2 id="collection-title"><span data-i18n="collection-title-first">Considered. Collected.</span><br><em data-i18n="collection-title-last">Unforgettable.</em></h2>
+            </div>
+            <a class="dark-link" href="#inventory"><span data-i18n="view-all-cars">View all available cars</span> <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="car-grid featured-grid" id="featured-cars" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="inventory-section section" id="inventory" aria-labelledby="inventory-title">
+        <div class="page-width">
+          <div class="section-heading inventory-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="section-find-drive">FIND YOUR DRIVE</span></p>
+              <h2 id="inventory-title"><span data-i18n="inventory-title-first">The collection,</span> <em data-i18n="inventory-title-last">in full.</em></h2>
+            </div>
+            <p class="inventory-subtitle"><span data-i18n="inventory-subtitle-first">Every car has a story.</span><br><span data-i18n="inventory-subtitle-last">Find the next chapter.</span></p>
+          </div>
+
+          <form class="filter-panel" id="filter-form" role="search" aria-label="Search and filter cars" data-i18n-aria-label="search-filter-cars">
+            <label class="search-field">
+              <span class="sr-only" data-i18n="search-make-model">Search by make or model</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+              <input id="search-input" type="search" placeholder="Search make or model" data-i18n-placeholder="search-placeholder" autocomplete="off">
+            </label>
+            <label class="select-field">
+              <span class="sr-only" data-i18n="filter-make">Filter by make</span>
+              <select id="make-filter"><option value="" data-i18n="all-makes">All makes</option></select>
+              <span class="select-chevron" aria-hidden="true">⌄</span>
+            </label>
+            <label class="select-field">
+              <span class="sr-only" data-i18n="filter-body-type">Filter by body style</span>
+              <select id="type-filter">
+                <option value="" data-i18n="all-body-types">All body styles</option>
+                <option value="SUV" data-i18n="body-suv">SUV</option>
+                <option value="Coupe" data-i18n="body-coupe">Coupe</option>
+                <option value="Sedan" data-i18n="body-sedan">Sedan</option>
+                <option value="Convertible" data-i18n="body-convertible">Convertible</option>
+              </select>
+              <span class="select-chevron" aria-hidden="true">⌄</span>
+            </label>
+            <label class="select-field">
+              <span class="sr-only" data-i18n="sort-cars">Sort cars</span>
+              <select id="sort-filter">
+                <option value="featured" data-i18n="sort-featured">Featured first</option>
+                <option value="price-low" data-i18n="sort-price-low">Price: low to high</option>
+                <option value="price-high" data-i18n="sort-price-high">Price: high to low</option>
+                <option value="year-new" data-i18n="sort-year-new">Year: newest first</option>
+              </select>
+              <span class="select-chevron" aria-hidden="true">⌄</span>
+            </label>
+            <button class="reset-button" type="reset"><span data-i18n="reset">Reset</span> <span aria-hidden="true">↺</span></button>
+          </form>
+
+          <div class="inventory-meta">
+            <p id="results-count" aria-live="polite"></p>
+            <span class="inventory-disclaimer" data-i18n="inventory-disclaimer">Illustrative listings; verify current stock and prices with our team.</span>
+            <span data-i18n="prices-in-aed">PRICES IN AED</span>
+          </div>
+          <div class="car-grid inventory-grid" id="all-cars" aria-live="polite"></div>
+          <p class="empty-state" id="empty-state" hidden data-i18n="no-matching-cars">No cars match those filters. Try changing your search.</p>
+        </div>
+      </section>
+
+      <section class="difference-section" id="about" aria-labelledby="difference-title">
+        <div class="difference-image" role="img" aria-label="Refined luxury car interior" data-i18n-aria-label="difference-image-alt"></div>
+        <div class="difference-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="section-difference">MORE THAN A MOTOR</span></p>
+          <h2 id="difference-title"><span data-i18n="difference-title-first">The right car</span><br><span data-i18n="difference-title-second">changes</span> <em data-i18n="difference-title-last">everything.</em></h2>
+          <p class="difference-copy" data-i18n="difference-copy">The best part of finding your next car should be the drive. We bring together a thoughtful collection, a personal approach, and the details that make the difference.</p>
+          <div class="difference-points">
+            <div><span class="point-number">01</span><p><strong data-i18n="difference-point-one-title">A considered collection</strong><small data-i18n="difference-point-one-copy">Standout cars chosen for more than just the badge.</small></p></div>
+            <div><span class="point-number">02</span><p><strong data-i18n="difference-point-two-title">Personal, from the start</strong><small data-i18n="difference-point-two-copy">Real conversations, clear answers, and room to decide.</small></p></div>
+            <div><span class="point-number">03</span><p><strong data-i18n="difference-point-three-title">At home in Abu Dhabi</strong><small data-i18n="difference-point-three-copy">A local team that understands what matters here.</small></p></div>
+          </div>
+          <a class="button button-outline" href="#contact"><span data-i18n="talk-to-team">Talk to our team</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact" aria-labelledby="contact-title">
+        <div class="page-width contact-inner">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> <span data-i18n="section-contact">YOUR NEXT CHAPTER</span></p>
+            <h2 id="contact-title"><span data-i18n="contact-title-first">Let’s find your</span><br><em data-i18n="contact-title-last">kind of drive.</em></h2>
+          </div>
+          <div class="contact-action">
+            <p data-i18n="contact-copy">Have a car in mind, or just starting to look? Tell us what you’re after and our team will help you take it from there.</p>
+            <a class="button button-gold" href="https://wa.me/?text=Hello%20Abu%20Dhabi%20Cars%20No.%201%2C%20I%27d%20like%20to%20enquire%20about%20your%20collection." target="_blank" rel="noopener noreferrer"><span data-i18n="contact-whatsapp">Start a WhatsApp conversation</span> <span aria-hidden="true">↗</span></a>
+            <small data-i18n="whatsapp-note">WhatsApp will let you choose a contact to send your message to.</small>
+            <div class="public-contact-details" id="public-contact-details" hidden></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-width footer-main">
+        <a class="brand footer-brand" href="#top" aria-label="Abu Dhabi Cars No. 1 home">
+          <span class="brand-mark" aria-hidden="true">AD<span>1</span></span>
+          <span class="brand-name">ABU DHABI CARS <b>№1</b><small data-i18n="brand-tagline">DRIVE THE EXCEPTIONAL</small></span>
+        </a>
+        <p class="footer-tagline"><span data-i18n="footer-tagline-first">A higher standard</span><br><span data-i18n="footer-tagline-last">of driving.</span></p>
+        <div class="footer-links">
+          <span data-i18n="footer-explore">EXPLORE</span>
+          <a href="#collection" data-i18n="footer-featured">Featured collection</a>
+          <a href="#inventory" data-i18n="footer-all-cars">All available cars</a>
+          <a href="#about" data-i18n="footer-difference">Our difference</a>
+        </div>
+        <div class="footer-links">
+          <span data-i18n="footer-get-in-touch">GET IN TOUCH</span>
+          <a href="#contact" data-i18n="footer-contact">Contact the team</a>
+          <a href="https://wa.me/?text=Hello%20Abu%20Dhabi%20Cars%20No.%201" target="_blank" rel="noopener noreferrer"><span data-i18n="footer-whatsapp">WhatsApp us</span> ↗</a>
+          <p data-i18n="footer-location">Abu Dhabi, United Arab Emirates</p>
+        </div>
+      </div>
+      <div class="page-width footer-bottom">
+        <span>© <span id="current-year"></span> <span data-i18n="footer-copyright">Abu Dhabi Cars №1. All rights reserved.</span></span>
+        <a href="#top"><span data-i18n="back-to-top">BACK TO TOP</span> ↑</a>
+        <span data-i18n="footer-crafted">CRAFTED FOR THE DRIVE</span>
+      </div>
+    </footer>
+
+    <dialog class="car-dialog" id="car-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close vehicle details" data-i18n-aria-label="close-car-details">×</button>
+      <div id="dialog-content"></div>
+    </dialog>
+  </body>
+</html>

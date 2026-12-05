@@ -1,0 +1,16 @@
+{
+  "name": "abu-dhabi-cars-no1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Abu Dhabi Cars No. 1 dealership website and inventory admin",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
